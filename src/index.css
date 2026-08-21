@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fredoka One', cursive;
+  --font-body: 'Nunito', sans-serif;
+
+  --color-peach: #FFF3E8;
+  --color-peach-dark: #FFE2C8;
+  --color-coral: #FF7B54;
+  --color-coral-soft: #FFB59D;
+  --color-coral-light: #FFF0EB;
+  --color-golden: #FFAA33;
+  --color-golden-light: #FFF4DD;
+  --color-mint: #52C78A;
+  --color-mint-soft: #95D5B2;
+  --color-mint-light: #E8F9F0;
+  --color-lavender: #9B7FE8;
+  --color-lavender-soft: #C4B5FD;
+  --color-lavender-light: #F0ECFF;
+  --color-sky: #5AADE0;
+  --color-sky-soft: #93C9F0;
+  --color-sky-light: #E5F4FF;
+  --color-rose: #F47BAA;
+  --color-rose-light: #FFF0F7;
+  --color-cream: #FFFBF5;
+  --color-brown: #3D2314;
+  --color-brown-mid: #7A4A2A;
+  --color-muted: #B08070;
+}
+
+html,
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #FFF3E8;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}

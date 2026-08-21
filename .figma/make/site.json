@@ -1,0 +1,10 @@
+{
+  "description": "Connect with family through an interactive tree and dashboard featuring birthdays, events, and memories, all in a warm, engaging design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
