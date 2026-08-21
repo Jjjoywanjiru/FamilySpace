@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Family Space",
+    "slug": "FamilySpace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF3E8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jjjoywanjiru.familyspace"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF3E8"
+      },
+      "package": "com.jjjoywanjiru.familyspace"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2467f9dc-f437-4277-892e-39a698dd07b7"
+      }
+    },
+    "owner": "jjjoywanjiru"
+  }
+}
